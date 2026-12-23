@@ -6,75 +6,171 @@
 <title>2026/12 長白山賞雪</title>
 <style>
   body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: #eef3f8; color: #1c2b3a; }
-  header { background: linear-gradient(160deg, #274b73, #5b84ad); color: #fff; padding: 32px 20px 24px; }
-  header h1 { margin: 0 0 8px; font-size: 28px; }
-  header p { margin: 0; opacity: .9; }
-  main { max-width: 640px; margin: 0 auto; padding: 16px; }
-  .route { background: #fff; border-radius: 14px; padding: 16px; margin-bottom: 16px; line-height: 1.9; font-weight: 600; }
-  .day { background: #fff; border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; display: flex; gap: 14px; }
-  .date { color: #274b73; font-weight: 700; min-width: 52px; }
-  .city { font-weight: 700; }
-  .note { color: #5a6b7a; margin-top: 2px; line-height: 1.6; }
-  .weather { margin-top: 6px; color: #274b73; font-weight: 600; }
-  h2 { font-size: 20px; margin: 24px 4px 12px; }
-  label.item { display: block; background: #fff; border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
-  footer { text-align: center; color: #7a8a99; padding: 24px; font-size: 14px; line-height: 1.7; }
+  header { background: linear-gradient(160deg, #274b73, #5b84ad); color: #fff; padding: 28px 20px 18px; text-align: center; }
+  header h1 { margin: 0 0 6px; font-size: 27px; }
+  header p { margin: 0; opacity: .92; }
+  .route { text-align: center; padding: 14px 16px 4px; font-weight: 600; line-height: 1.8; }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px; max-width: 640px; margin: 0 auto; }
+  .chip { flex: 0 0 auto; border: 1px solid #b9cbdd; background: #fff; color: #274b73; border-radius: 999px; padding: 7px 14px; font-size: 15px; cursor: pointer; }
+  .chip.on { background: #274b73; color: #fff; border-color: #274b73; }
+  main { max-width: 640px; margin: 0 auto; padding: 4px 16px 16px; }
+  .page { display: none; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 4px 18px rgba(39,75,115,.12); }
+  .page.on { display: block; }
+  .hero { width: 100%; height: 300px; object-fit: cover; display: block; background: #d7e3ef; }
+  .body { padding: 18px 20px 22px; }
+  .date { color: #5b84ad; font-weight: 700; }
+  h2 { margin: 4px 0 10px; font-size: 24px; }
+  h2 span { font-size: 16px; color: #5a6b7a; font-weight: 500; margin-left: 10px; }
+  .weather { display: inline-block; background: #eef3f8; color: #274b73; font-weight: 700; border-radius: 999px; padding: 6px 14px; margin-bottom: 12px; }
+  ul { margin: 0; padding-left: 20px; line-height: 1.9; font-size: 16px; }
+  .hl { background: #f6f9fc; border-left: 4px solid #5b84ad; padding: 10px 14px; border-radius: 0 10px 10px 0; line-height: 1.7; }
+  .nav { display: flex; justify-content: space-between; max-width: 640px; margin: 0 auto; padding: 0 16px 8px; }
+  .nav button { border: 0; background: #274b73; color: #fff; border-radius: 999px; padding: 10px 20px; font-size: 16px; cursor: pointer; }
+  .nav button:disabled { background: #b9cbdd; }
+  footer { text-align: center; color: #7a8a99; padding: 18px; font-size: 13px; line-height: 1.7; }
 </style>
 </head>
 <body>
 <header>
-  <h1>2026/12 長白山賞雪</h1>
+  <h1>❄️ 2026/12 長白山賞雪</h1>
   <p>12/24 ～ 1/2 · 長春、延邊 · 賞雪、窗景咖啡、慢遊</p>
 </header>
+<div class="route">上海浦東 ✈ 吉林 🚄 琿春 🚗 防川 · 圖們 · 延吉 🚗 二道白河 🚄 長春</div>
+<div class="chips"><button class="chip" data-i="0">12/24</button><button class="chip" data-i="1">12/25</button><button class="chip" data-i="2">12/26</button><button class="chip" data-i="3">12/27</button><button class="chip" data-i="4">12/28</button><button class="chip" data-i="5">12/29</button><button class="chip" data-i="6">12/30</button><button class="chip" data-i="7">12/31</button><button class="chip" data-i="8">1/1</button><button class="chip" data-i="9">1/2</button></div>
 <main>
-  <div class="route">上海浦東 ✈ 吉林 🚄 琿春 🚗 防川 · 圖們 · 延吉 🚗 二道白河 🚄 長春</div>
-
-  <div class="day" data-date="2026-12-24" data-lat="31.14" data-lon="121.81"><div class="date">12/24</div><div><div class="city">上海浦東</div><div class="note">晚間抵達，機場旁過夜</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-25" data-lat="43.84" data-lon="126.55"><div class="date">12/25</div><div><div class="city">吉林</div><div class="note">包車接機，採購防寒裝備，天主教堂與咖啡</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-26" data-lat="42.87" data-lon="130.36"><div class="date">12/26</div><div><div class="city">吉林 → 琿春</div><div class="note">清晨松花江霧凇，高鐵 D513，歐式街、帝王蟹</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-27" data-lat="42.89" data-lon="129.51"><div class="date">12/27</div><div><div class="city">琿春 → 延吉</div><div class="note">自駕防川一眼看三國、圖們江公園、延吉網紅牆</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-28" data-lat="42.44" data-lon="128.10"><div class="date">12/28</div><div><div class="city">延吉 → 二道白河</div><div class="note">自駕冰雪公路，傍晚前抵達</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-29" data-lat="42.44" data-lon="128.10"><div class="date">12/29</div><div><div class="city">二道白河</div><div class="note">環長白山公路、華美勝地、7 號咖啡</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-30" data-lat="42.44" data-lon="128.10"><div class="date">12/30</div><div><div class="city">二道白河</div><div class="note">雪景咖啡與小鎮漫遊，傍晚還車</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2026-12-31" data-lat="43.89" data-lon="125.32"><div class="date">12/31</div><div><div class="city">二道白河 → 長春</div><div class="note">高鐵 K5091，偽滿皇宮、桂林路跨年</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2027-01-01" data-lat="43.89" data-lon="125.32"><div class="date">1/1</div><div><div class="city">長春</div><div class="note">這有山、54 路電車、新民大街、南湖公園</div><div class="weather">天氣載入中…</div></div></div>
-  <div class="day" data-date="2027-01-02" data-lat="43.89" data-lon="125.32"><div class="date">1/2</div><div><div class="city">長春 → 台灣</div><div class="note">清晨送機，經上海浦東返台</div><div class="weather">天氣載入中…</div></div></div>
-
-  <h2>出發清單</h2>
-  <div id="checklist"></div>
-</main>
-<footer>不進長白山景區 · 不滑雪 · 慢慢看雪<br>天氣資料：Open-Meteo，每次開啟自動更新</footer>
+<section class="page" data-date="2026-12-24" data-lat="31.14" data-lon="121.81">
+  <img class="hero" src="https://s.eximg.jp/exnews/feed/Recordchina/6c/Recordchina_991947/Recordchina_991947_1.jpg" alt="上海浦東" loading="lazy">
+  <div class="body">
+    <div class="date">12/24（四）</div>
+    <h2>上海浦東<span>夜宿機場旁</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>傍晚從桃園出發，晚間抵達上海浦東</li><li>住機場旁飯店，早點休息</li></ul>
+    <p class="hl">✨ 旅程的第一晚，明早飛向冰雪吉林。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-25" data-lat="43.84" data-lon="126.55">
+  <img class="hero" src="https://p9.itc.cn/q_70/images03/20230130/08c9e9de5bb14ca3a42f05ab6fd5380f.jpeg" alt="吉林" loading="lazy">
+  <div class="body">
+    <div class="date">12/25（五）</div>
+    <h2>吉林<span>冬日序曲</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>飛抵長春，包車前往吉林</li><li>萬里購物廣場採購雪地靴與防寒裝備</li><li>傍晚天主教堂、1917 咖啡</li></ul>
+    <p class="hl">✨ 第一次走進零下的東北，把自己包成熊。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-26" data-lat="42.87" data-lon="130.36">
+  <img class="hero" src="https://p9.itc.cn/q_70/images03/20230130/08c9e9de5bb14ca3a42f05ab6fd5380f.jpeg" alt="吉林 → 琿春" loading="lazy">
+  <div class="body">
+    <div class="date">12/26（六）</div>
+    <h2>吉林 → 琿春<span>霧凇與邊境之夜</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>清晨松花江畔看霧凇</li><li>高鐵 D513 前往琿春</li><li>歐式街散步，帝王蟹晚餐</li></ul>
+    <p class="hl">✨ 玉樹瓊枝的清晨，晚上換成俄式街景與海鮮。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-27" data-lat="42.89" data-lon="129.51">
+  <img class="hero" src="https://b0.bdstatic.com/fdc52ea98dbb4eff8d1fbddec9a087f1.jpg@h_1280" alt="琿春 → 延吉" loading="lazy">
+  <div class="body">
+    <div class="date">12/27（日）</div>
+    <h2>琿春 → 延吉<span>一眼看三國</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>自駕防川，一眼看中國、俄羅斯、北韓</li><li>圖們江公園，隔江看北韓</li><li>傍晚延吉網紅牆與美食</li></ul>
+    <p class="hl">✨ 站在三國交界，一條江分開三個世界。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-28" data-lat="42.44" data-lon="128.1">
+  <img class="hero" src="https://media65.melon365.com/other/2013/7-22/oth4554456982aae804ab81c474eb5465f1d6946a7fd0017.jpg" alt="延吉 → 二道白河" loading="lazy">
+  <div class="body">
+    <div class="date">12/28（一）</div>
+    <h2>延吉 → 二道白河<span>冰雪公路</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>自駕經龍井、和龍、松江鎮</li><li>沿途朝鮮族村寨與雪原山林</li><li>傍晚前抵達長白山腳下</li></ul>
+    <p class="hl">✨ 不走高速，整天都在雪景公路裡慢慢開。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-29" data-lat="42.44" data-lon="128.1">
+  <img class="hero" src="https://ak-d.tripcdn.com/images/1mi4z12000d7aalyiB08C_W_640_0_R5_Q80.jpg?proc=source/trip" alt="二道白河" loading="lazy">
+  <div class="body">
+    <div class="date">12/29（二）</div>
+    <h2>二道白河<span>瑞士小鎮與咖啡</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>走環長白山公路到華美勝地</li><li>瑞士小鎮拍照、逛商店</li><li>7 號咖啡窗邊看雪</li></ul>
+    <p class="hl">✨ 不進景區、不滑雪，咖啡配雪景就很夠。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-30" data-lat="42.44" data-lon="128.1">
+  <img class="hero" src="https://media65.melon365.com/other/2013/7-22/oth4554456982aae804ab81c474eb5465f1d6946a7fd0017.jpg" alt="二道白河" loading="lazy">
+  <div class="body">
+    <div class="date">12/30（三）</div>
+    <h2>二道白河<span>雲端咖啡</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>搭纜車上雲頂咖啡，遠眺長白山</li><li>雪絨花森林營地看木屋與馴鹿</li><li>傍晚還車，鎮上夜景散步</li></ul>
+    <p class="hl">✨ 在落地窗前喝咖啡，看整片雪原發呆。</p>
+  </div>
+</section>
+<section class="page" data-date="2026-12-31" data-lat="43.89" data-lon="125.32">
+  <img class="hero" src="https://ak-d.tripcdn.com/images/1A0w1d000001ell24858D_R_900_600.jpg" alt="二道白河 → 長春" loading="lazy">
+  <div class="body">
+    <div class="date">12/31（四）</div>
+    <h2>二道白河 → 長春<span>跨年漫遊</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>火車 K5091 前往長春</li><li>偽滿皇宮，紅牆白雪</li><li>松苑賓館下午茶，桂林路跨年</li></ul>
+    <p class="hl">✨ 在百年建築裡喝下午茶，晚上迎接新年。</p>
+  </div>
+</section>
+<section class="page" data-date="2027-01-01" data-lat="43.89" data-lon="125.32">
+  <img class="hero" src="https://tr-osdcp.qunarzz.com/tr_osd_tr_hy/tr-osd-tr-mapi-img_0bf7fe6266663f1affe7c1d2d4be571f.jpg_r_750x1000_.jpg" alt="長春" loading="lazy">
+  <div class="body">
+    <div class="date">1/1（五）</div>
+    <h2>長春<span>元旦文藝漫遊</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>這有山室內山城</li><li>54 路復古電車雪景</li><li>新民大街老建築、南湖公園</li></ul>
+    <p class="hl">✨ 新年第一天，電車、老街與冰封的湖。</p>
+  </div>
+</section>
+<section class="page" data-date="2027-01-02" data-lat="43.89" data-lon="125.32">
+  <img class="hero" src="https://img.pconline.com.cn/images/photoblog/6/4/2/3/6423714/20081/20/1200816938031.jpg" alt="長春 → 台灣" loading="lazy">
+  <div class="body">
+    <div class="date">1/2（六）</div>
+    <h2>長春 → 台灣<span>回家</span></h2>
+    <div class="weather">天氣載入中…</div>
+    <ul><li>清晨前往機場</li><li>經上海浦東返回桃園</li></ul>
+    <p class="hl">✨ 帶著一身雪的記憶，回家。</p>
+  </div>
+</section></main>
+<div class="nav"><button id="prev">← 前一天</button><button id="next">後一天 →</button></div>
+<footer>不進長白山景區 · 不滑雪 · 慢慢看雪<br>天氣資料：Open-Meteo，每次開啟自動更新 · 照片為網路公開圖片</footer>
 <script>
-  // 出發清單
-  const items = ["台胞證", "護照", "大陸上網卡", "行動電源（CCC 標識）", "羽絨服", "帽子、手套、厚襪", "過夜用品放隨身", "電子保單存手機"];
-  const box = document.getElementById("checklist");
-  const saved = JSON.parse(localStorage.getItem("packing") || "{}");
-  items.forEach(function (name) {
-    const label = document.createElement("label");
-    label.className = "item";
-    const cb = document.createElement("input");
-    cb.type = "checkbox";
-    cb.checked = !!saved[name];
-    cb.onchange = function () { saved[name] = cb.checked; localStorage.setItem("packing", JSON.stringify(saved)); };
-    label.appendChild(cb);
-    label.appendChild(document.createTextNode(" " + name));
-    box.appendChild(label);
-  });
+  const pages = document.querySelectorAll(".page");
+  const chips = document.querySelectorAll(".chip");
+  let cur = 0;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Shanghai" });
+  pages.forEach(function (p, i) { if (p.dataset.date === today) cur = i; });
+  function show(i) {
+    cur = Math.max(0, Math.min(pages.length - 1, i));
+    pages.forEach(function (p, j) { p.classList.toggle("on", j === cur); });
+    chips.forEach(function (c, j) { c.classList.toggle("on", j === cur); });
+    document.getElementById("prev").disabled = cur === 0;
+    document.getElementById("next").disabled = cur === pages.length - 1;
+    chips[cur].scrollIntoView({ inline: "center", block: "nearest" });
+  }
+  chips.forEach(function (c) { c.onclick = function () { show(+c.dataset.i); }; });
+  document.getElementById("prev").onclick = function () { show(cur - 1); };
+  document.getElementById("next").onclick = function () { show(cur + 1); };
+  show(cur);
 
-  // 每日天氣（Open-Meteo，免金鑰）
   const codeText = {
     0: "☀️ 晴", 1: "🌤️ 大致晴", 2: "⛅ 多雲", 3: "☁️ 陰",
     45: "🌫️ 霧", 48: "🌫️ 霧凇",
     51: "🌦️ 毛毛雨", 53: "🌦️ 毛毛雨", 55: "🌦️ 毛毛雨",
-    61: "🌧️ 小雨", 63: "🌧️ 雨", 65: "🌧️ 大雨",
-    66: "🌧️ 凍雨", 67: "🌧️ 凍雨",
+    61: "🌧️ 小雨", 63: "🌧️ 雨", 65: "🌧️ 大雨", 66: "🌧️ 凍雨", 67: "🌧️ 凍雨",
     71: "❄️ 小雪", 73: "❄️ 雪", 75: "❄️ 大雪", 77: "❄️ 雪粒",
     80: "🌦️ 陣雨", 81: "🌦️ 陣雨", 82: "🌦️ 大陣雨",
     85: "🌨️ 陣雪", 86: "🌨️ 大陣雪",
     95: "⛈️ 雷雨", 96: "⛈️ 雷雨冰雹", 99: "⛈️ 雷雨冰雹"
   };
   const cache = {};
-  document.querySelectorAll(".day").forEach(function (el) {
+  pages.forEach(function (el) {
     const date = el.dataset.date, lat = el.dataset.lat, lon = el.dataset.lon;
     const target = el.querySelector(".weather");
     const key = lat + "," + lon;
@@ -91,10 +187,8 @@
       const hi = Math.round(data.daily.temperature_2m_max[i]);
       const lo = Math.round(data.daily.temperature_2m_min[i]);
       const pop = data.daily.precipitation_probability_max[i];
-      target.textContent = desc + "　" + lo + "° ～ " + hi + "°C" + (pop != null ? "　降水機率 " + pop + "%" : "");
-    }).catch(function () {
-      target.textContent = "天氣資料暫時無法取得";
-    });
+      target.textContent = desc + "　" + lo + "° ～ " + hi + "°C" + (pop != null ? "　降水 " + pop + "%" : "");
+    }).catch(function () { target.textContent = "天氣資料暫時無法取得"; });
   });
 </script>
 </body>
