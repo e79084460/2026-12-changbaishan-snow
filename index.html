@@ -15,9 +15,10 @@
   .date { color: #274b73; font-weight: 700; min-width: 52px; }
   .city { font-weight: 700; }
   .note { color: #5a6b7a; margin-top: 2px; line-height: 1.6; }
+  .weather { margin-top: 6px; color: #274b73; font-weight: 600; }
   h2 { font-size: 20px; margin: 24px 4px 12px; }
   label.item { display: block; background: #fff; border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
-  footer { text-align: center; color: #7a8a99; padding: 24px; font-size: 14px; }
+  footer { text-align: center; color: #7a8a99; padding: 24px; font-size: 14px; line-height: 1.7; }
 </style>
 </head>
 <body>
@@ -28,22 +29,23 @@
 <main>
   <div class="route">上海浦東 ✈ 吉林 🚄 琿春 🚗 防川 · 圖們 · 延吉 🚗 二道白河 🚄 長春</div>
 
-  <div class="day"><div class="date">12/24</div><div><div class="city">上海浦東</div><div class="note">晚間抵達，機場旁過夜</div></div></div>
-  <div class="day"><div class="date">12/25</div><div><div class="city">吉林</div><div class="note">包車接機，採購防寒裝備，天主教堂與咖啡</div></div></div>
-  <div class="day"><div class="date">12/26</div><div><div class="city">吉林 → 琿春</div><div class="note">清晨松花江霧凇，高鐵 D513，歐式街、帝王蟹</div></div></div>
-  <div class="day"><div class="date">12/27</div><div><div class="city">琿春 → 延吉</div><div class="note">自駕防川一眼看三國、圖們江公園、延吉網紅牆</div></div></div>
-  <div class="day"><div class="date">12/28</div><div><div class="city">延吉 → 二道白河</div><div class="note">自駕冰雪公路，傍晚前抵達</div></div></div>
-  <div class="day"><div class="date">12/29</div><div><div class="city">二道白河</div><div class="note">環長白山公路、華美勝地、7 號咖啡</div></div></div>
-  <div class="day"><div class="date">12/30</div><div><div class="city">二道白河</div><div class="note">雪景咖啡與小鎮漫遊，傍晚還車</div></div></div>
-  <div class="day"><div class="date">12/31</div><div><div class="city">二道白河 → 長春</div><div class="note">高鐵 K5091，偽滿皇宮、桂林路跨年</div></div></div>
-  <div class="day"><div class="date">1/1</div><div><div class="city">長春</div><div class="note">這有山、54 路電車、新民大街、南湖公園</div></div></div>
-  <div class="day"><div class="date">1/2</div><div><div class="city">長春 → 台灣</div><div class="note">清晨送機，經上海浦東返台</div></div></div>
+  <div class="day" data-date="2026-12-24" data-lat="31.14" data-lon="121.81"><div class="date">12/24</div><div><div class="city">上海浦東</div><div class="note">晚間抵達，機場旁過夜</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-25" data-lat="43.84" data-lon="126.55"><div class="date">12/25</div><div><div class="city">吉林</div><div class="note">包車接機，採購防寒裝備，天主教堂與咖啡</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-26" data-lat="42.87" data-lon="130.36"><div class="date">12/26</div><div><div class="city">吉林 → 琿春</div><div class="note">清晨松花江霧凇，高鐵 D513，歐式街、帝王蟹</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-27" data-lat="42.89" data-lon="129.51"><div class="date">12/27</div><div><div class="city">琿春 → 延吉</div><div class="note">自駕防川一眼看三國、圖們江公園、延吉網紅牆</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-28" data-lat="42.44" data-lon="128.10"><div class="date">12/28</div><div><div class="city">延吉 → 二道白河</div><div class="note">自駕冰雪公路，傍晚前抵達</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-29" data-lat="42.44" data-lon="128.10"><div class="date">12/29</div><div><div class="city">二道白河</div><div class="note">環長白山公路、華美勝地、7 號咖啡</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-30" data-lat="42.44" data-lon="128.10"><div class="date">12/30</div><div><div class="city">二道白河</div><div class="note">雪景咖啡與小鎮漫遊，傍晚還車</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2026-12-31" data-lat="43.89" data-lon="125.32"><div class="date">12/31</div><div><div class="city">二道白河 → 長春</div><div class="note">高鐵 K5091，偽滿皇宮、桂林路跨年</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2027-01-01" data-lat="43.89" data-lon="125.32"><div class="date">1/1</div><div><div class="city">長春</div><div class="note">這有山、54 路電車、新民大街、南湖公園</div><div class="weather">天氣載入中…</div></div></div>
+  <div class="day" data-date="2027-01-02" data-lat="43.89" data-lon="125.32"><div class="date">1/2</div><div><div class="city">長春 → 台灣</div><div class="note">清晨送機，經上海浦東返台</div><div class="weather">天氣載入中…</div></div></div>
 
   <h2>出發清單</h2>
   <div id="checklist"></div>
 </main>
-<footer>不進長白山景區 · 不滑雪 · 慢慢看雪</footer>
+<footer>不進長白山景區 · 不滑雪 · 慢慢看雪<br>天氣資料：Open-Meteo，每次開啟自動更新</footer>
 <script>
+  // 出發清單
   const items = ["台胞證", "護照", "大陸上網卡", "行動電源（CCC 標識）", "羽絨服", "帽子、手套、厚襪", "過夜用品放隨身", "電子保單存手機"];
   const box = document.getElementById("checklist");
   const saved = JSON.parse(localStorage.getItem("packing") || "{}");
@@ -57,6 +59,42 @@
     label.appendChild(cb);
     label.appendChild(document.createTextNode(" " + name));
     box.appendChild(label);
+  });
+
+  // 每日天氣（Open-Meteo，免金鑰）
+  const codeText = {
+    0: "☀️ 晴", 1: "🌤️ 大致晴", 2: "⛅ 多雲", 3: "☁️ 陰",
+    45: "🌫️ 霧", 48: "🌫️ 霧凇",
+    51: "🌦️ 毛毛雨", 53: "🌦️ 毛毛雨", 55: "🌦️ 毛毛雨",
+    61: "🌧️ 小雨", 63: "🌧️ 雨", 65: "🌧️ 大雨",
+    66: "🌧️ 凍雨", 67: "🌧️ 凍雨",
+    71: "❄️ 小雪", 73: "❄️ 雪", 75: "❄️ 大雪", 77: "❄️ 雪粒",
+    80: "🌦️ 陣雨", 81: "🌦️ 陣雨", 82: "🌦️ 大陣雨",
+    85: "🌨️ 陣雪", 86: "🌨️ 大陣雪",
+    95: "⛈️ 雷雨", 96: "⛈️ 雷雨冰雹", 99: "⛈️ 雷雨冰雹"
+  };
+  const cache = {};
+  document.querySelectorAll(".day").forEach(function (el) {
+    const date = el.dataset.date, lat = el.dataset.lat, lon = el.dataset.lon;
+    const target = el.querySelector(".weather");
+    const key = lat + "," + lon;
+    if (!cache[key]) {
+      const url = "https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon +
+        "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+        "&timezone=Asia%2FShanghai&start_date=2026-12-24&end_date=2027-01-02";
+      cache[key] = fetch(url).then(function (r) { return r.json(); });
+    }
+    cache[key].then(function (data) {
+      const i = data.daily.time.indexOf(date);
+      if (i < 0) { target.textContent = "天氣預報尚未涵蓋"; return; }
+      const desc = codeText[data.daily.weather_code[i]] || "天氣";
+      const hi = Math.round(data.daily.temperature_2m_max[i]);
+      const lo = Math.round(data.daily.temperature_2m_min[i]);
+      const pop = data.daily.precipitation_probability_max[i];
+      target.textContent = desc + "　" + lo + "° ～ " + hi + "°C" + (pop != null ? "　降水機率 " + pop + "%" : "");
+    }).catch(function () {
+      target.textContent = "天氣資料暫時無法取得";
+    });
   });
 </script>
 </body>
