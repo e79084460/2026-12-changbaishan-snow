@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026/12 長白山賞雪</title>
+<style>
+  body { font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif; margin: 0; background: #eef3f8; color: #1c2b3a; }
+  header { background: linear-gradient(160deg, #274b73, #5b84ad); color: #fff; padding: 32px 20px 24px; }
+  header h1 { margin: 0 0 8px; font-size: 28px; }
+  header p { margin: 0; opacity: .9; }
+  main { max-width: 640px; margin: 0 auto; padding: 16px; }
+  .route { background: #fff; border-radius: 14px; padding: 16px; margin-bottom: 16px; line-height: 1.9; font-weight: 600; }
+  .day { background: #fff; border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; display: flex; gap: 14px; }
+  .date { color: #274b73; font-weight: 700; min-width: 52px; }
+  .city { font-weight: 700; }
+  .note { color: #5a6b7a; margin-top: 2px; line-height: 1.6; }
+  h2 { font-size: 20px; margin: 24px 4px 12px; }
+  label.item { display: block; background: #fff; border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
+  footer { text-align: center; color: #7a8a99; padding: 24px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>2026/12 長白山賞雪</h1>
+  <p>12/24 ～ 1/2 · 長春、延邊 · 賞雪、窗景咖啡、慢遊</p>
+</header>
+<main>
+  <div class="route">上海浦東 ✈ 吉林 🚄 琿春 🚗 防川 · 圖們 · 延吉 🚗 二道白河 🚄 長春</div>
+
+  <div class="day"><div class="date">12/24</div><div><div class="city">上海浦東</div><div class="note">晚間抵達，機場旁過夜</div></div></div>
+  <div class="day"><div class="date">12/25</div><div><div class="city">吉林</div><div class="note">包車接機，採購防寒裝備，天主教堂與咖啡</div></div></div>
+  <div class="day"><div class="date">12/26</div><div><div class="city">吉林 → 琿春</div><div class="note">清晨松花江霧凇，高鐵 D513，歐式街、帝王蟹</div></div></div>
+  <div class="day"><div class="date">12/27</div><div><div class="city">琿春 → 延吉</div><div class="note">自駕防川一眼看三國、圖們江公園、延吉網紅牆</div></div></div>
+  <div class="day"><div class="date">12/28</div><div><div class="city">延吉 → 二道白河</div><div class="note">自駕冰雪公路，傍晚前抵達</div></div></div>
+  <div class="day"><div class="date">12/29</div><div><div class="city">二道白河</div><div class="note">環長白山公路、華美勝地、7 號咖啡</div></div></div>
+  <div class="day"><div class="date">12/30</div><div><div class="city">二道白河</div><div class="note">雪景咖啡與小鎮漫遊，傍晚還車</div></div></div>
+  <div class="day"><div class="date">12/31</div><div><div class="city">二道白河 → 長春</div><div class="note">高鐵 K5091，偽滿皇宮、桂林路跨年</div></div></div>
+  <div class="day"><div class="date">1/1</div><div><div class="city">長春</div><div class="note">這有山、54 路電車、新民大街、南湖公園</div></div></div>
+  <div class="day"><div class="date">1/2</div><div><div class="city">長春 → 台灣</div><div class="note">清晨送機，經上海浦東返台</div></div></div>
+
+  <h2>出發清單</h2>
+  <div id="checklist"></div>
+</main>
+<footer>不進長白山景區 · 不滑雪 · 慢慢看雪</footer>
+<script>
+  const items = ["台胞證", "護照", "大陸上網卡", "行動電源（CCC 標識）", "羽絨服", "帽子、手套、厚襪", "過夜用品放隨身", "電子保單存手機"];
+  const box = document.getElementById("checklist");
+  const saved = JSON.parse(localStorage.getItem("packing") || "{}");
+  items.forEach(function (name) {
+    const label = document.createElement("label");
+    label.className = "item";
+    const cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.checked = !!saved[name];
+    cb.onchange = function () { saved[name] = cb.checked; localStorage.setItem("packing", JSON.stringify(saved)); };
+    label.appendChild(cb);
+    label.appendChild(document.createTextNode(" " + name));
+    box.appendChild(label);
+  });
+</script>
+</body>
+</html>
